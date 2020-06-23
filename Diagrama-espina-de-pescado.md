@@ -1,2 +1,0 @@
-[daiafraammaa](https://drive.google.com/file/d/100KZ3JyyddepOyX61EkU5PucxGWHWV4O/view?usp=sharing)# Diagrama de espina de pescado 
-## Se elaboro un diagrama de espina de pescado para identificar las causas del problema a solucionar ![Diagrama de espina de pescado ]
