@@ -1,0 +1,1 @@
+# A continuación se muestra el tablero de visión del producto  [Tablero Vision del producto](https://drive.google.com/file/d/1-DxgGfGOtp7iEkW5DEFnsrmDIkJQnole/view?usp=sharing)
