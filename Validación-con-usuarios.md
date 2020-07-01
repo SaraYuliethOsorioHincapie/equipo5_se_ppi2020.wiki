@@ -1,0 +1,1 @@
+# Esta es la validación realizada para el proyecto Auto-click[Validacion ](https://drive.google.com/file/d/1-DxgGfGOtp7iEkW5DEFnsrmDIkJQnole/view?usp=sharing) 
