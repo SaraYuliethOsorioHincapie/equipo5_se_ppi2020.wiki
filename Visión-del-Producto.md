@@ -1,1 +1,1 @@
-# A continuación se muestra el tablero de visión del producto (https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/Vision%20del%20producto%20Lista%202.png)
+# A continuación se muestra el tablero de visión del producto ![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/Vision%20del%20producto%20Lista%202.png)
