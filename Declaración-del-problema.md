@@ -1,6 +1,6 @@
 # Declaración del problema  
 
-## En el corregimiento de Santa Elena encontramos muchas
+En el corregimiento de Santa Elena encontramos muchas
 dificultades a la hora de solicitar un servicio de movilidad, en
 este caso el transporte de colectivos. El transporte publico no
 llega hasta muchos lugares, o trabaja hasta ciertos horarios y
