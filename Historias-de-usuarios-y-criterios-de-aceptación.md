@@ -1,1 +1,1 @@
-![historias de usuarios y criterios de aceptacion](https://drive.google.com/file/d/1JE2-SNtWkIAh8at3ajov9KKYu1GlXsJu/view?usp=sharing) 
+[historias de usuarios y criterios de aceptación ](https://drive.google.com/file/d/1JE2-SNtWkIAh8at3ajov9KKYu1GlXsJu/view?usp=sharing)
