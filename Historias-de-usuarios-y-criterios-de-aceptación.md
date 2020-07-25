@@ -1,1 +1,1 @@
-![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/Historia%20de%20usuarios%20Auto-Click.png)
+![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/historias%20de%20usuarios%20y%20criterios%20de%20aceptacion.png)
