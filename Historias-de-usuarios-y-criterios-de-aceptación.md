@@ -1,1 +1,1 @@
-![historias de usuarios y criterios de aceptacion](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/commit/83da434d6fb1b4ec71a8f0263191bc9a7bf22c11)
+https://github.com/SaraOsorio0644/equipo5_se_ppi2020/commit/83da434d6fb1b4ec71a8f0263191bc9a7bf22c11
