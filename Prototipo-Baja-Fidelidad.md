@@ -1,0 +1,1 @@
+![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/Prototipo%20Baja%20Fidelidad%201.png)
