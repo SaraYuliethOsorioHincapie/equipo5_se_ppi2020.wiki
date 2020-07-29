@@ -3,7 +3,7 @@
 ![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/PROTOTIPO%20SUCIO%203.png)
 ![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/PROTOTIPO%20SUCIO%204.png)
 ![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/PROTOTIPO%20SUCIO%205.png)
-![](http://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/PROTOTIPO%20SUCIO%206.png)
+![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/PROTOTIPO%20SUCIO%206.png)
 ![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/PROTOTIPO%20SUCIO%207.png)
 ![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/PROTOTIPO%20SUCIO%208.png)
 ![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/PROTOTIPO%20SUCIO%209.png)
