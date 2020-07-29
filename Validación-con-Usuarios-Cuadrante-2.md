@@ -1,0 +1,1 @@
+![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/Validacion%20con%20usuarios%202.png)
