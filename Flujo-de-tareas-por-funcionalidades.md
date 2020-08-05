@@ -1,1 +1,5 @@
-jjj
+![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/Flujo%20de%20tareas%20Auto-Click%20%201.png)
+![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/Flujo%20de%20tareas%20Auto-Click%20%202.png)
+![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/Flujo%20de%20tareas%20Auto-Click%20%203.png)
+![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/Flujo%20de%20tareas%20Auto-Click%20%204.png)
+![](https://github.com/SaraOsorio0644/equipo5_se_ppi2020/blob/master/Flujo%20de%20tareas%20Auto-Click%20%205.png)
