@@ -1,2 +1,3 @@
 # ENTIDADES Y ATRIBUTOS ![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Entidades%20y%20atributos%201.png)![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Entidades%20y%20atributos%202....png)![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Entidades%20y%20atributos%203.png)![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Entidades%20y%20atributos%204.png)![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Entidades%20y%20atributos%205.png)![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Entidades%20y%20atributos%206.png)
-## RELACIÓN 
+# RELACIÓN 
+![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Relaciones%20auto-click.png)
