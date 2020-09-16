@@ -3,3 +3,8 @@
 ![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Tabla%20auto.png)
 ![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/tabla%20viaje%201.png)
 ![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/tabla%20precio.png)
+![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/RELACION%20ADM_USUARIO.......png)
+![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/RELACION%20USUARIO_AUTO.png)
+![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/RELACION%20AUTO_CONDUCTOR....png)
+![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/RELACION%20CONDUCTOR_VIAJE.pngç)
+![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/RELACION%20VIAJE%20PRECIO.png)
