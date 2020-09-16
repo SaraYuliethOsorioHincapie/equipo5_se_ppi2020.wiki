@@ -1,0 +1,5 @@
+![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Tabla%20adm.png)
+![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/tabla%20usuario%201.png)![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/tabla%20conductr.png)
+![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Tabla%20auto.png)
+![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/tabla%20viaje%201.png)
+![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/tabla%20precio.png)
