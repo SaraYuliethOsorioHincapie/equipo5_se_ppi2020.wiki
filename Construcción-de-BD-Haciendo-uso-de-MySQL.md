@@ -1,7 +1,0 @@
-![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/pantallazos.png)
-![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/captura.png)
-![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/captura1.png)
-![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/captura3.png)
-![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Captura4.png)
-![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Captura5.png)
-![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Captura6.png)
