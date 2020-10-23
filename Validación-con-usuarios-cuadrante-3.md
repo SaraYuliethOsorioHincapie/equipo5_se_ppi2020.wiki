@@ -1,0 +1,1 @@
+![](https://github.com/SaraYuliethOsorioHincapie/equipo5_se_ppi2020/blob/master/Validacion%20cuadrante%203.PNG)
